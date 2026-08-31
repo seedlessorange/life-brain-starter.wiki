@@ -1,6 +1,18 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-sweeping.png" width="110" align="right" alt="">
-
 # Troubleshooting
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| [How it works](How-it-works) | The files, the fields, and what makes something go red. |
+| [The six looks](The-six-looks) | Same brain, six skins. |
+| [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
+| **Troubleshooting** | When the page will not load or a workstream will not show. |
 
 **The page will not load.** Check whether the black window running `serve.py` is still open. That program is the brain, and closing it stops the page without losing anything.
 
@@ -32,3 +44,9 @@ python3 brain/tools/rooms.py
 **A date in a task is being ignored.** A date written only in words inside the task text, like "the trip 20-25 Aug", is invisible to the ranking. Give it a `(due ...)` suffix. Today lists the rest under what the ranking cannot see.
 
 For anything else, open Claude Code in the folder and describe it. `CLAUDE.md` in there explains how the whole thing fits together, so it can usually diagnose its own plumbing.
+
+---
+
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Commands](Commands) · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · Troubleshooting
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-sweeping.png" width="110" align="right" alt="">

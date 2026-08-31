@@ -1,6 +1,18 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-waiting.png" width="110" align="right" alt="">
-
 # Privacy and boundaries
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| [How it works](How-it-works) | The files, the fields, and what makes something go red. |
+| [The six looks](The-six-looks) | Same brain, six skins. |
+| [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| **Privacy and boundaries** | What stays on your machine, and what Claude is never allowed to do. |
+| [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
 ## Where your life lives
 
@@ -66,3 +78,9 @@ python3 brain/tools/update.py ~/Downloads/life-brain-<date>.zip --yes  # apply
 ```
 
 New settings arrive with sensible defaults, every value you changed keeps your value, replaced files are archived, and git gets a snapshot first, so the whole update is undoable.
+
+---
+
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Commands](Commands) · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · Privacy and boundaries · [Troubleshooting](Troubleshooting)
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-waiting.png" width="110" align="right" alt="">

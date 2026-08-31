@@ -1,10 +1,22 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-map.png" width="120" align="right" alt="">
-
 # The page
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| **The page** | A tab-by-tab tour, with screenshots. |
+| [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| [How it works](How-it-works) | The files, the fields, and what makes something go red. |
+| [The six looks](The-six-looks) | Same brain, six skins. |
+| [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
+| [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
 The page opens on Today, and every tab is a view of the same markdown files. Every button writes back to those files, so the page and the files cannot disagree. Ticking a task also stamps its workstream as touched, because ticking is touching.
 
-The brain below belongs to a fictional freelance designer in Lisbon. None of it is real.
+The brain below belongs to a fictional freelance designer in Lisbon. None of it is real. The shots use the soft brutalism skin, which is one of [six](The-six-looks).
 
 ## Today
 
@@ -103,3 +115,9 @@ The same page, over [Tailscale](https://tailscale.com) if you set that up.
 The server re-reads your project folders on a timer, and the page notices any change, whether that is a tick, a Claude session finishing, or an edit you made in a text editor. It reloads within seconds, so you never press refresh.
 
 [Six different looks for the same page](The-six-looks)
+
+---
+
+[Home](Home) · [Installing](Installing) · The page · [Commands](Commands) · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-map.png" width="120" align="right" alt="">

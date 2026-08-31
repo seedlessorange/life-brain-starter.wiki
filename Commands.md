@@ -1,6 +1,18 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-thinking.png" width="110" align="right" alt="">
-
 # Commands
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| **Commands** | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| [How it works](How-it-works) | The files, the fields, and what makes something go red. |
+| [The six looks](The-six-looks) | Same brain, six skins. |
+| [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
+| [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
 Slash commands you run inside Claude Code, in the brain's folder.
 
@@ -87,3 +99,9 @@ Weekly. Refreshes the events shortlist for wherever you are, filtered to your ta
 Where your Claude usage went, and how to spend less of it.
 
 [How the files underneath work](How-it-works)
+
+---
+
+[Home](Home) · [Installing](Installing) · [The page](The-page) · Commands · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-thinking.png" width="110" align="right" alt="">

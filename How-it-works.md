@@ -1,6 +1,18 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-sleuthing.png" width="110" align="right" alt="">
-
 # How it works
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| **How it works** | The files, the fields, and what makes something go red. |
+| [The six looks](The-six-looks) | Same brain, six skins. |
+| [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
+| [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
 ## The part that sounds impossible
 
@@ -96,3 +108,9 @@ Thresholds live in `brain/config.json` and are yours to change.
 Message content, phone numbers and addresses are never stored here.
 
 [What Claude is and is not allowed to do](Privacy-and-boundaries)
+
+---
+
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Commands](Commands) · How it works · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-sleuthing.png" width="110" align="right" alt="">

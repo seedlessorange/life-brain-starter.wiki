@@ -1,6 +1,18 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-kite.png" width="110" align="right" alt="">
-
 # The six looks
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| [How it works](How-it-works) | The files, the fields, and what makes something go red. |
+| **The six looks** | Same brain, six skins. |
+| [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
+| [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
 The page ships with six skins. Same brain, same files, same buttons. Pick the one you will actually want to open in the morning and then forget about it.
 
@@ -55,3 +67,9 @@ Ink on stock, heavy rules, editorial headlines. It treats today's plan like a fr
 </p>
 
 There is a light and dark mode on the same menu. The skins are plain CSS in `brain/appearance.css`, so if none of the six is yours, ask Claude in the folder for a seventh.
+
+---
+
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Commands](Commands) · [How it works](How-it-works) · The six looks · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-kite.png" width="110" align="right" alt="">

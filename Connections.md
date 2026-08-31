@@ -1,6 +1,18 @@
-<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-envelope.png" width="110" align="right" alt="">
-
 # Connections
+
+## Start here
+
+| | |
+|---|---|
+| [Home](Home) | Start of the wiki. |
+| [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
+| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
+| [How it works](How-it-works) | The files, the fields, and what makes something go red. |
+| [The six looks](The-six-looks) | Same brain, six skins. |
+| **Connections** | Chats, calendar, Telegram, email, voice memos, the night shift. |
+| [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
+| [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
 Each of these is optional and takes minutes. The Connections button at the top right of the page shows the same list with live status. Ask Claude in the folder to set any of them up.
 
@@ -73,3 +85,9 @@ It prints a short briefing to paste into that repo's `CLAUDE.md`. Add `--hook` a
 ## What is different on Windows
 
 Everything above works the same, with two notes. Secrets, meaning the Beeper token and email app passwords, go in Windows Credential Manager, which needs `pip install keyring`. And Tailscale is found automatically, either on PATH or in the default install folder.
+
+---
+
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Commands](Commands) · [How it works](How-it-works) · [The six looks](The-six-looks) · Connections · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+
+<img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-envelope.png" width="110" align="right" alt="">

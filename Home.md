@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-waving.png" width="130" alt="">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-celebrating.png" width="150" alt="">
 </p>
 
 # Life brain
@@ -7,10 +7,6 @@
 A second brain for your life admin. Plain markdown files on your own machine, a page that renders them, and Claude Code doing the filing.
 
 It answers three questions a to-do list leaves open. What is decaying, meaning deadlines gone past and things you have not touched in weeks. Whose court the ball is in, meaning what sits with you, what sits with someone else, and who has gone quiet long enough to chase. And what deserves your next free hour, as a short ranked list rather than two hundred tasks.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/brochure.png" width="820" alt="The one-page brochure: the morning plan, your plate, your people, drafts, capture, project folders, the week forecast, the briefing, habits and goals, and the map.">
-</p>
 
 ## Start here
 
@@ -24,6 +20,12 @@ It answers three questions a to-do list leaves open. What is decaying, meaning d
 | [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
+
+## The one-page version
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/brochure.png" width="820" alt="The one-page brochure: the morning plan, your plate, your people, drafts, capture, project folders, the week forecast, the briefing, habits and goals, and the map.">
+</p>
 
 ## What it looks like in use
 
