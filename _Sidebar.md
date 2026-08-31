@@ -1,0 +1,20 @@
+### Life brain
+
+**[Home](Home)**
+
+**Getting going**
+- [Installing](Installing)
+- [Commands](Commands)
+- [Troubleshooting](Troubleshooting)
+
+**Using it**
+- [The page](The-page)
+- [The six looks](The-six-looks)
+- [How it works](How-it-works)
+
+**Going further**
+- [Connections](Connections)
+- [Privacy and boundaries](Privacy-and-boundaries)
+
+---
+[The repo](https://github.com/seedlessorange/life-brain-starter)
