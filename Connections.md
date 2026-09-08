@@ -46,6 +46,8 @@ Claude writes the draft. The page shows exactly what would be sent, meaning the 
 
 An app password from your provider lives in your system keychain rather than in a file. Personal-circle contacts are blocked in code, so the brain will not message your family whatever a draft says.
 
+**Microsoft accounts can send but not be read.** Microsoft switched off password logins for reading mail, so no app password works for an Outlook, work or school account — there is no setting that changes this. Reading needs Gmail, Yahoo or iCloud. If your tasks arrive at a school Microsoft address, set a rule in Outlook forwarding the senders that matter to one of those, and read them there.
+
 There is also a headers-only read mode, off by default, that answers one question: who has written to you more recently than you wrote back. It never reads a subject or a body, and it only runs when you press the button.
 
 ## Tasks from your mail
