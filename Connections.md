@@ -48,6 +48,10 @@ An app password from your provider lives in your system keychain rather than in 
 
 There is also a headers-only read mode, off by default, that answers one question: who has written to you more recently than you wrote back. It never reads a subject or a body, and it only runs when you press the button.
 
+## Tasks from your mail
+
+Whitelist a sender on the page — an address or a whole domain, like your school's — and their emails can propose tasks. The safety is in what the reader is allowed to do, not just who is on the list: only messages your own mail server vouches for (DMARC) are read, the body goes to a small model with no tools and no access to your files, and all it can produce is up to three suggestions in a tray on the page. Nothing enters your brain until you press Accept, which adds one line to your inbox for normal triage. Runs on your click only; the scheduled jobs cannot start it.
+
 ## Voice memos
 
 Recordings dropped on the page get transcribed locally. A Mac with `mlx_whisper` uses its own GPU, and every other machine needs one install:
