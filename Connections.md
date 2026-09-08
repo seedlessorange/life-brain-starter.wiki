@@ -68,9 +68,19 @@ On Windows, double-click `Set Up Mornings (Windows).bat` once, which registers a
 
 Heavy jobs, meaning queued asks and the end-of-day tidy, run at 01:00 in their own usage window so they never eat your daytime allowance. Set it up once with `Set Up Night Shift (Windows).bat` or `zsh brain/tools/setup_night.sh`, and after that it is a switch on the page.
 
+On Linux, both scheduled jobs run under plain bash — point cron at `morning.sh` and `night.sh`, or let the [Docker](Docker) stack's cron container do it.
+
 ## Your phone
 
 Run [Tailscale](https://tailscale.com) and the page becomes reachable from your phone on your own private network. Nothing is exposed to the internet.
+
+To have it as an app rather than a browser tab, run this once on the machine that hosts the brain:
+
+```
+tailscale serve --bg 7718
+```
+
+That gives the page a real https address on your tailnet. Open it on the phone, then Share → "Add to Home Screen" on iOS or "Install app" in Chrome on Android. It opens in its own window with its own icon, and the last loaded pages still open when you have no signal.
 
 ## Your other repos' Claude
 

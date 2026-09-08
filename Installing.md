@@ -6,6 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | **Installing** | Python, Claude Code, and the double-click that starts it. |
+| [Docker](Docker) | The brain on a home server — page and night jobs in containers. |
 | [The page](The-page) | A tab-by-tab tour, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |

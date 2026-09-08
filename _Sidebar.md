@@ -4,6 +4,7 @@
 
 **Getting going**
 - [Installing](Installing)
+- [Docker](Docker)
 - [Commands](Commands)
 - [Troubleshooting](Troubleshooting)
 
