@@ -14,7 +14,7 @@ It answers three questions a to-do list leaves open. What is decaying, meaning d
 |---|---|
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
 | [Docker](Docker) | The brain on a home server — page and night jobs in containers. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
 | [The six looks](The-six-looks) | Same brain, six skins. |
@@ -33,14 +33,14 @@ It answers three questions a to-do list leaves open. What is decaying, meaning d
 Every screenshot in this wiki comes from a made-up brain belonging to a fictional freelance designer in Lisbon. There is a rebrand due on the eighteenth, a tax return eleven days late, a dad in Porto who will not book his own hearing appointment, and a friend who has been owed a reply for eleven weeks.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/today.png" width="900" alt="The Today tab: one answer to what deserves the next hour, three tasks, two-minute chases, countdowns, habits and the week forecast.">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/today.png" width="900" alt="The Today tab: three tasks for the day, the two-minute sweep, For you, and Today's rhythm beside them.">
 </p>
 
-The top of the page answers one question. Below it sit three things for today, sized to the hours you actually have rather than the hours a calendar thinks you have.
+Today answers one question, what do I do now. Three things, sized to the hours you actually have rather than the hours a calendar thinks you have, then the replies and small errands you can clear in two minutes, then For you: every draft, question and finished piece of work waiting on you, in one list. Talking to Claude is one box, on every page.
 
 ## What you need
 
-Python 3, free from [python.org](https://www.python.org/downloads/), which most Macs and Linux machines already have. And [Claude Code](https://claude.com/claude-code) for the half that does the filing. The page works without Claude Code, though the Ask box needs it.
+Python 3, free from [python.org](https://www.python.org/downloads/), which most Macs and Linux machines already have. And [Claude Code](https://claude.com/claude-code) for the half that does the filing. The page works without Claude Code, though the box needs it.
 
 There is no account, no database, and no subscription beyond the Claude one you already have. The files stay on your computer.
 

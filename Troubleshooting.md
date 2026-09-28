@@ -6,7 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
 | [The six looks](The-six-looks) | Same brain, six skins. |
@@ -36,12 +36,14 @@ set BRAIN_PORT=7799                              # Windows
 **The page shows old content.** The generated pages are rebuilt from the markdown. Ask Claude to rebuild, or run:
 
 ```
-python3 brain/tools/build.py
-python3 brain/tools/map.py
-python3 brain/tools/rooms.py
+python3 brain/tools/rebuild.py
 ```
 
-**A date in a task is being ignored.** A date written only in words inside the task text, like "the trip 20-25 Aug", is invisible to the ranking. Give it a `(due ...)` suffix. Today lists the rest under what the ranking cannot see.
+**A date in a task is being ignored.** A date written only in words inside the task text, like "the trip 20-25 Aug", is invisible to the ranking. Give it a `(due ...)` suffix. The Plate lists the rest under what the ranking can't see.
+
+**The School tab has gone.** It shows only while the season set under `now` in `brain/config.json` names School, and it steps aside the day `now.until` passes. Set `now` for the season you are in.
+
+**The calendar shows nothing.** It is read only while `"calendar": true` is set in `brain/config.json`. Off means nothing reads it, including the morning plan. Turn it on under the hood, in Connections.
 
 For anything else, open Claude Code in the folder and describe it. `CLAUDE.md` in there explains how the whole thing fits together, so it can usually diagnose its own plumbing.
 

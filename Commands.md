@@ -6,7 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | **Commands** | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
 | [The six looks](The-six-looks) | Same brain, six skins. |
@@ -60,7 +60,7 @@ Folds a Claude account export, years of old conversations, into the brain.
 
 ### `/queue`
 
-Works through the asks you sent from the page's Ask box. Each one gets an answer back on its card explaining what Claude did. Queuing costs nothing, so batch five asks into one run rather than firing five runs.
+Works through the asks you queued from the page, such as the box's "Queue it for later". Each one comes back in For you, on Today, explaining what Claude did. Queuing costs nothing, so batch five asks into one run rather than firing five runs.
 
 ### `/sync`
 
@@ -87,6 +87,20 @@ Consulting frameworks on a business question, yours or a case. It has a `drill` 
 ### `/analyst`
 
 Switches the whole session into analytical mode: hypothesis first, MECE, assumptions labelled, one recommendation at the end.
+
+### `/teach`
+
+Tutor mode. It finds where your understanding of a topic runs out, shows a plan from there, and teaches one checked step at a time. Run it with no topic to review the recall cards that are due. Study guides on the School tab have a Teach me this button that starts it on one section.
+
+## Writing and recordings
+
+### `/write`
+
+Writes something in your voice for someone else to read, following the voice guide in `brain/writing-rules.md`. When you correct a draft's wording, the lesson is added to that guide, so the next draft starts closer.
+
+### `/transcribe`
+
+Turns a recording into a transcript you can find again, beside the recording, then files what was said: tasks, dates, people.
 
 ## Housekeeping
 

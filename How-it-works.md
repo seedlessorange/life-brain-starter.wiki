@@ -6,7 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | **How it works** | The files, the fields, and what makes something go red. |
 | [The six looks](The-six-looks) | Same brain, six skins. |
@@ -31,11 +31,11 @@ The browser never touches your computer. Your own program does, and the page is 
 | `brain/people.md` | The relationships you decided to keep warm, and whether they are. |
 | `brain/habits.md`, `goals.md`, `season.md` | What you are building in yourself, your finish lines, this season's bucket list. |
 | `brain/waiting.md` | Small "waiting on someone" items that do not merit a workstream. |
-| `brain/inbox.md` | Dump one-liners here, or use the Capture button. Claude sorts them. |
+| `brain/inbox.md` | Dump one-liners here, or tell the box "Just save it". Claude sorts them. |
 | `brain/decisions.md` | Choices you have made, append-only, so you stop re-deciding them. |
 | `brain/ideas.md` | The idea shelf. New ventures land here rather than in your workstreams. |
-| `brain/config.json` | Decay thresholds, your project folders, the settings. |
-| `brain/index.html`, `map.html`, `synced.md` | Generated. Never edit these; edit the markdown and they rebuild. |
+| `brain/config.json` | Decay thresholds, your project folders, your projects and the area of life each belongs to, the settings. |
+| `brain/index.html`, `map.html`, `rooms.html`, `synced.md` | Generated. Never edit these; edit the markdown and they rebuild. |
 
 Because it is all markdown, nothing is locked in. It opens in Obsidian, greps fine, diffs fine, and if you abandon the tooling entirely the files still read as plain English.
 
@@ -79,7 +79,7 @@ One `##` heading and a few fields:
 
 Overdue means past its `Due` date. Cold means it is yours and `Touched` is more than a fortnight ago. Needs a chase means the ball is with someone else and `Since` is more than a week ago. Never started means the status says so and nothing has moved.
 
-A person works the same way, surfacing once they are past the rhythm you chose. So does a goal past its date, which makes its whole room shout.
+A person works the same way, surfacing once they are past the rhythm you chose. So does a goal past its date, which makes its whole project shout.
 
 Thresholds live in `brain/config.json` and are yours to change.
 

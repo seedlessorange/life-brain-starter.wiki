@@ -6,7 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
 | [The six looks](The-six-looks) | Same brain, six skins. |
@@ -14,7 +14,7 @@
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
 
-Each of these is optional and takes minutes. The Connections button at the top right of the page shows the same list with live status. Ask Claude in the folder to set any of them up.
+Each of these is optional and takes minutes. Under the hood, behind the gear at the top right, the page lists them with their live status. Ask Claude in the folder to set any of them up.
 
 ## Chats, without logging anything
 
@@ -52,11 +52,11 @@ There is also a headers-only read mode, off by default, that answers one questio
 
 ## Tasks from your mail
 
-Whitelist a sender on the page — an address or a whole domain, like your school's — and their emails can propose tasks. The safety is in what the reader is allowed to do, not just who is on the list: only messages your own mail server vouches for (DMARC) are read, the body goes to a small model with no tools and no access to your files, and all it can produce is up to three suggestions in a tray on the page. Nothing enters your brain until you press Accept, which adds one line to your inbox for normal triage. Runs on your click only; the scheduled jobs cannot start it.
+Whitelist a sender on the page — an address or a whole domain, like your school's — and their emails can propose tasks. The safety is in what the reader is allowed to do, not just who is on the list: only messages your own mail server vouches for (DMARC) are read, the body goes to a small model with no tools and no access to your files, and all it can produce is up to three suggestions in For you, on Today. Nothing enters your brain until you press Accept, which adds one line to your inbox for normal triage. Runs on your click only; the scheduled jobs cannot start it.
 
 ## Voice memos
 
-Recordings dropped on the page get transcribed locally. A Mac with `mlx_whisper` uses its own GPU, and every other machine needs one install:
+Recordings get transcribed on your own machine, from the Transcribe button beside each one under the hood. A Mac with `mlx_whisper` uses its own GPU, and every other machine needs one install:
 
 ```
 pip install faster-whisper
@@ -72,7 +72,7 @@ On Windows, double-click `Set Up Mornings (Windows).bat` once, which registers a
 
 ## The night shift
 
-Heavy jobs, meaning queued asks and the end-of-day tidy, run at 01:00 in their own usage window so they never eat your daytime allowance. Set it up once with `Set Up Night Shift (Windows).bat` or `zsh brain/tools/setup_night.sh`, and after that it is a switch on the page.
+Heavy jobs, meaning queued asks and the end-of-day tidy, run at 01:00 in their own usage window so they never eat your daytime allowance. Set it up once with `Set Up Night Shift (Windows).bat` or `zsh brain/tools/setup_night.sh`, and after that it is a switch under the hood.
 
 On Linux, both scheduled jobs run under plain bash — point cron at `morning.sh` and `night.sh`, or let the [Docker](Docker) stack's cron container do it.
 

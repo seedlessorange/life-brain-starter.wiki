@@ -6,7 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
 | **The six looks** | Same brain, six skins. |
@@ -16,7 +16,7 @@
 
 The page ships with six skins. Same brain, same files, same buttons. Pick the one you will actually want to open in the morning and then forget about it.
 
-Change it from the menu at the top right of the page.
+Change it under the hood: the gear at the top right, then The look.
 
 ## Workroom
 

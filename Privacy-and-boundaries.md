@@ -6,7 +6,7 @@
 |---|---|
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
-| [The page](The-page) | A tab-by-tab tour, with screenshots. |
+| [The page](The-page) | The five places, the box and For you, with screenshots. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
 | [The six looks](The-six-looks) | Same brain, six skins. |
@@ -24,7 +24,7 @@ The secrets that do exist, a Beeper token or an email app password or a calendar
 
 This is the rule the whole thing is built around, and it holds in an unattended 1am run exactly as it holds in conversation.
 
-Claude never sends anything as you. No email, no message, no post, no form submission. Drafts go into a file and onto the page with the send controls, and pressing send is yours.
+Claude never sends anything as you. No email, no message, no post, no form submission. Drafts go into a file and into For you, on Today, with the send controls, and pressing send is yours.
 
 ### Personal circles are draft-only, in code
 
