@@ -15,9 +15,10 @@ It answers three questions a to-do list leaves open. What is decaying, meaning d
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
 | [Docker](Docker) | The brain on a home server — page and night jobs in containers. |
 | [The page](The-page) | The five places, the box and For you, with screenshots. |
+| [Talking to it](Talking-to-it) | Speak to the brain and hear it answer. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
-| [The six looks](The-six-looks) | Same brain, six skins. |
+| [The seven looks](The-seven-looks) | Same brain, seven skins. |
 | [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
@@ -36,7 +37,7 @@ Every screenshot in this wiki comes from a made-up brain belonging to a fictiona
   <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/today.png" width="900" alt="The Today tab: three tasks for the day, the two-minute sweep, For you, and Today's rhythm beside them.">
 </p>
 
-Today answers one question, what do I do now. Three things, sized to the hours you actually have rather than the hours a calendar thinks you have, then the replies and small errands you can clear in two minutes, then For you: every draft, question and finished piece of work waiting on you, in one list. Talking to Claude is one box, on every page.
+Today answers one question, what do I do now. Three things, sized to the hours you actually have rather than the hours a calendar thinks you have, then the replies and small errands you can clear in two minutes, then For you: every draft, question and finished piece of work waiting on you, in one list. Talking to Claude is one box, on every page, and there is a voice too: the small orb in the bar listens and answers out loud. The [Orbit look](The-seven-looks) opens Today on it.
 
 ## What you need
 

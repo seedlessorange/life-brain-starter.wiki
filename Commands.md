@@ -7,9 +7,10 @@
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
 | [The page](The-page) | The five places, the box and For you, with screenshots. |
+| [Talking to it](Talking-to-it) | Speak to the brain and hear it answer. |
 | **Commands** | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
-| [The six looks](The-six-looks) | Same brain, six skins. |
+| [The seven looks](The-seven-looks) | Same brain, seven skins. |
 | [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
@@ -25,6 +26,8 @@ Where things stand. It reads everything, syncs your project folders, tells you i
 ### `/wrap`
 
 Folds what happened back into the files. Dates stamped, statuses updated, `next.md` re-ranked, the day's digest written, pages rebuilt. Run it when you get up, so next week's you is not relying on this week's memory.
+
+It also notices the commands you keep starting by hand. One you started five times in a month, cleanly each time, is proposed for a schedule as a question for you. Nothing moves until you say yes, and a no is remembered.
 
 ## Every morning
 
@@ -92,6 +95,10 @@ Switches the whole session into analytical mode: hypothesis first, MECE, assumpt
 
 Tutor mode. It finds where your understanding of a topic runs out, shows a plan from there, and teaches one checked step at a time. Run it with no topic to review the recall cards that are due. Study guides on the School tab have a Teach me this button that starts it on one section.
 
+### `/research`
+
+A question into a research brief for a deep-research tool: the context, the exact question and the shape of a good answer, saved as a draft you copy and paste. When the report comes back, the findings are filed under the task.
+
 ## Writing and recordings
 
 ### `/write`
@@ -108,6 +115,10 @@ Turns a recording into a transcript you can find again, beside the recording, th
 
 Weekly. Refreshes the events shortlist for wherever you are, filtered to your taste. It surfaces things and never books or buys.
 
+### `/pack`
+
+A trip into a packing list, built from the trip, the place, the weather and your sizes. It lands as a draft checklist you can paste into a notes app.
+
 ### `/usage-audit`
 
 Where your Claude usage went, and how to spend less of it.
@@ -116,6 +127,6 @@ Where your Claude usage went, and how to spend less of it.
 
 ---
 
-[Home](Home) · [Installing](Installing) · [The page](The-page) · Commands · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Talking to it](Talking-to-it) · Commands · [How it works](How-it-works) · [The seven looks](The-seven-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
 
 <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-thinking.png" width="110" align="right" alt="">

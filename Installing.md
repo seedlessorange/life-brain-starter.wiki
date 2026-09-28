@@ -8,9 +8,10 @@
 | **Installing** | Python, Claude Code, and the double-click that starts it. |
 | [Docker](Docker) | The brain on a home server — page and night jobs in containers. |
 | [The page](The-page) | The five places, the box and For you, with screenshots. |
+| [Talking to it](Talking-to-it) | Speak to the brain and hear it answer. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
-| [The six looks](The-six-looks) | Same brain, six skins. |
+| [The seven looks](The-seven-looks) | Same brain, seven skins. |
 | [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
@@ -79,6 +80,6 @@ The triage, the re-ranking, the dates and the page rebuilds happen without you. 
 
 ---
 
-[Home](Home) · Installing · [The page](The-page) · [Commands](Commands) · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+[Home](Home) · Installing · [The page](The-page) · [Talking to it](Talking-to-it) · [Commands](Commands) · [How it works](How-it-works) · [The seven looks](The-seven-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
 
 <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-wayfinding.png" width="110" align="right" alt="">

@@ -7,9 +7,10 @@
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
 | [The page](The-page) | The five places, the box and For you, with screenshots. |
+| [Talking to it](Talking-to-it) | Speak to the brain and hear it answer. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | **How it works** | The files, the fields, and what makes something go red. |
-| [The six looks](The-six-looks) | Same brain, six skins. |
+| [The seven looks](The-seven-looks) | Same brain, seven skins. |
 | [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
@@ -107,10 +108,30 @@ Thresholds live in `brain/config.json` and are yours to change.
 
 Message content, phone numbers and addresses are never stored here.
 
+## The blueprints
+
+The brain can draw itself. `python3 brain/tools/blueprints.py --export` makes four working drawings from your own files: how a request travels, the skill backbone, where everything lives, and a day of what runs on its own. They land in `brain/blueprints/` as a page, a PDF and a picture per sheet, and the gear links to them. Numbers and times come from your brain, so a rerun keeps them true. These are the demo brain's.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/blueprint-1.png" width="900" alt="Sheet 1, a request end to end: five front doors, one server, three levels from no model to a full Claude run in a sandbox, and drafts that wait for your click.">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/blueprint-2.png" width="900" alt="Sheet 2, the skill backbone: for each area a chore done by hand, the command that replaced it, and what starts it now.">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/blueprint-3.png" width="900" alt="Sheet 3, where it all lives: what comes in, the core Claude keeps organised, what goes out, and the map Claude reads.">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/blueprint-4.png" width="900" alt="Sheet 4, a day on its own: the night shift, the morning plan, recordings and the evening update on a 24-hour line.">
+</p>
+
 [What Claude is and is not allowed to do](Privacy-and-boundaries)
 
 ---
 
-[Home](Home) · [Installing](Installing) · [The page](The-page) · [Commands](Commands) · How it works · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+[Home](Home) · [Installing](Installing) · [The page](The-page) · [Talking to it](Talking-to-it) · [Commands](Commands) · How it works · [The seven looks](The-seven-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
 
 <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-sleuthing.png" width="110" align="right" alt="">

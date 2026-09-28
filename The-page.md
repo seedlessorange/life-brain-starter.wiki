@@ -7,9 +7,10 @@
 | [Home](Home) | Start of the wiki. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
 | **The page** | The five places, the box and For you, with screenshots. |
+| [Talking to it](Talking-to-it) | Speak to the brain and hear it answer. |
 | [Commands](Commands) | `/onboard`, `/today`, `/brief`, `/wrap` and the rest. |
 | [How it works](How-it-works) | The files, the fields, and what makes something go red. |
-| [The six looks](The-six-looks) | Same brain, six skins. |
+| [The seven looks](The-seven-looks) | Same brain, seven skins. |
 | [Connections](Connections) | Chats, calendar, Telegram, email, voice memos, the night shift. |
 | [Privacy and boundaries](Privacy-and-boundaries) | What stays on your machine, and what Claude is never allowed to do. |
 | [Troubleshooting](Troubleshooting) | When the page will not load or a workstream will not show. |
@@ -18,7 +19,7 @@ The page is five places and one box. Each place answers one question: **Today**,
 
 Everything you tap writes back to the markdown files, so the page and the files cannot disagree. Ticking a task also stamps its workstream as touched, because ticking is touching.
 
-The brain below belongs to a fictional freelance designer in Lisbon. None of it is real. The shots use the soft brutalism skin, which is one of [six](The-six-looks).
+The brain below belongs to a fictional freelance designer in Lisbon. None of it is real. The shots use the soft brutalism skin, which is one of [seven](The-seven-looks).
 
 ## Today
 
@@ -51,7 +52,7 @@ Open a line and you act on it right there. For anyone in a personal circle a dra
 The one way to talk to Claude, on every page. Open it with ✦ Ask in the header, the ✦ in the corner, or Cmd-K (Ctrl-K on Windows).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/box.png" width="900" alt="The box open beside Today: For you at the top, then the conversation and the field to type in.">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/box.png" width="900" alt="The box: For you at the top, then the Run row, the plan line, the conversation and the field to type in.">
 </p>
 
 It knows where you opened it. From a project's page it talks about that project, and when the project has a folder the conversation works inside that folder. From a task or a person it opens already holding their details. From anywhere else it reads your whole brain.
@@ -65,6 +66,12 @@ The ⋯ beside Send changes how it handles the next thing you say.
 **Just save it** puts your words in the inbox as they are, with no model involved, and Claude files them on the next run. **Tick off what happened** is the daily update: say what got done and it is ticked where it lives. **Keep it as my journal** stores your words for the day. **Queue it for later** hands the job to the next queue run, which is the cheap way to batch several asks. The rest start a conversation with that approach in front: a draft in your voice, a report before anything changes, a plain answer, a critique, the consulting frameworks.
 
 Under each answer a line says which of your files the turn changed, read from what Claude actually did rather than what it says it did. Above the conversation sit For you and anything Claude is working on right now. Every conversation is also listed at full size under the hood, in Conversations.
+
+Above the conversation there is a Run row too. Plan today, Catch me up, Work the queue and Wrap up start those commands in the background after asking once, and a thin line under them shows how much of your Claude plan this week has used. Under each answer, ▸ Hear it reads it aloud.
+
+## Talking to it
+
+The small orb beside ✦ Ask is a microphone. Tap it, speak, pause, and the answer comes back out loud. How it decides what to do with what you said, and how to pick its voice, is on [Talking to it](Talking-to-it).
 
 ## Plate
 
@@ -154,6 +161,12 @@ The gear at the top right.
 
 The machinery lives here: the jobs Claude can run and how the last runs went, the queue and everything Claude has finished, the connections with their live state, what Claude spends, the look, and the brain's own memory, such as your voice guide and the decisions you have made. **Usage** and **Conversations** sit beside it.
 
+Two newer things live here as well. **Voice** picks who speaks each language and how fast. **AI and spend** shows your Claude plan the way `/usage` shows it inside Claude Code: this week and the current five-hour window.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/plan-meter.png" width="560" alt="The plan meter under the hood: 34 percent of the week used, the five-hour window at 12 percent, and when it resets.">
+</p>
+
 ## On a phone
 
 The same page, over [Tailscale](https://tailscale.com) if you set that up. The five places sit along the bottom and the ✦ in the thumb corner.
@@ -166,10 +179,10 @@ The same page, over [Tailscale](https://tailscale.com) if you set that up. The f
 
 The server re-reads your project folders on a timer, and the page notices any change, whether that is a tick, a Claude session finishing, or an edit you made in a text editor. It reloads within seconds, so you never press refresh.
 
-[Six different looks for the same page](The-six-looks)
+[Seven different looks for the same page](The-seven-looks)
 
 ---
 
-[Home](Home) · [Installing](Installing) · The page · [Commands](Commands) · [How it works](How-it-works) · [The six looks](The-six-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
+[Home](Home) · [Installing](Installing) · The page · [Talking to it](Talking-to-it) · [Commands](Commands) · [How it works](How-it-works) · [The seven looks](The-seven-looks) · [Connections](Connections) · [Privacy and boundaries](Privacy-and-boundaries) · [Troubleshooting](Troubleshooting)
 
 <img src="https://raw.githubusercontent.com/wiki/seedlessorange/life-brain-starter/images/art-map.png" width="120" align="right" alt="">

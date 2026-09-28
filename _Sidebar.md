@@ -10,7 +10,8 @@
 
 **Using it**
 - [The page](The-page)
-- [The six looks](The-six-looks)
+- [Talking to it](Talking-to-it)
+- [The seven looks](The-seven-looks)
 - [How it works](How-it-works)
 
 **Going further**
