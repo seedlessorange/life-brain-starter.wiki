@@ -12,6 +12,9 @@ It answers three questions a to-do list leaves open. What is decaying, meaning d
 
 | | |
 |---|---|
+| [The Brain Guide](The-Brain-Guide) | Every feature explained, with use cases, drawings, your first week and a glossary. |
+| [Cheat sheet](Cheat-sheet) | The brain on one printable page. |
+| [FAQ](FAQ) | Is my data safe, what it costs, what if it gets something wrong. |
 | [Installing](Installing) | Python, Claude Code, and the double-click that starts it. |
 | [Docker](Docker) | The brain on a home server — page and night jobs in containers. |
 | [The page](The-page) | The five places, the box and For you, with screenshots. |

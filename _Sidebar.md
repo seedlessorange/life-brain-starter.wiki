@@ -3,6 +3,9 @@
 **[Home](Home)**
 
 **Getting going**
+- [The Brain Guide](The-Brain-Guide)
+- [Cheat sheet](Cheat-sheet)
+- [FAQ](FAQ)
 - [Installing](Installing)
 - [Docker](Docker)
 - [Commands](Commands)
